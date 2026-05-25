@@ -1,0 +1,6 @@
+{
+  "name": "Toddler Car Game",
+  "description": "A cartoon-style, safe, and colorful car driving game designed specifically for toddlers with easy controls, cute interactive elements, and educational rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
